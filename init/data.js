@@ -150,7 +150,7 @@ const sampleListings = [
       filename: "wanderlust_DEV/parisian_rooftop_apartment_12"
     },
     price: 8900,
-    location: "Paris",
+    location: "Paris", 
     country: "France",
     category: "Iconic Cities",
     geometry: { type: "Point", coordinates: [2.3522, 48.8566] }

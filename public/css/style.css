@@ -18,8 +18,10 @@ body{
 }
 
 .navbar{
-    height: 5rem;
- background-color: white;
+  
+    min-height: 5rem;
+    background-color: white;
+
 }
 
 .fa-compass{
@@ -117,9 +119,11 @@ body{
 
 .show-img{
    
+   
     height: 45vh;
     max-height: 500px;
-    width: 500px !important;
+    width: 100% !important;
+
 }
 
 
@@ -154,6 +158,14 @@ body{
     margin: 10px;
     margin-bottom: 20px;
  }
+
+
+@media (max-width: 576px) {
+  #map {
+    height: 250px;
+    margin: 10px 0;
+  }
+}
 
 
  /* .mapboxgl-popup-content {
@@ -199,3 +211,6 @@ form .btn {
 form .btn {
     width: auto !important;
 }
+
+
+
