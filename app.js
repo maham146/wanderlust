@@ -43,7 +43,7 @@ const store = MongoStore.create({
   touchAfter:24*3600
 })
 
-store.on('error',()=>{
+store.on('error',(err)=>{
   console.log('ERROR IN MONGO SESSION STORE',err)
 })
 
@@ -119,7 +119,10 @@ app.use((err,req,res,next)=>{
   // res.status(statusCode).send(message)
 })
 
-
-app.listen(3000,()=>{
+if (process.env.VERCEL !== '1') {
+  app.listen(3000, () => {
     console.log('Server is listening on port 3000')
-})
+  })
+}
+
+module.exports = app
